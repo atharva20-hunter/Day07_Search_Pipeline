@@ -1,0 +1,32 @@
+[
+    {
+        "source_id": "FIXTURE001",
+        "source": "Fixture",
+        "name": "Pune Rental Services",
+        "description": "Equipment rental and leasing services",
+        "city": "Pune",
+        "country": "India",
+        "phone": "9876543210",
+        "email": "rental@example.com"
+    },
+    {
+        "source_id": "FIXTURE002",
+        "source": "Fixture",
+        "name": "Pune Manufacturing Works",
+        "description": "Manufacturing and production services",
+        "city": "Pune",
+        "country": "India",
+        "phone": "9876543211",
+        "email": "manufacturing@example.com"
+    },
+    {
+        "source_id": "FIXTURE003",
+        "source": "Fixture",
+        "name": "Pune Logistics Services",
+        "description": "Logistics and transportation services",
+        "city": "Pune",
+        "country": "India",
+        "phone": "9876543212",
+        "email": "logistics@example.com"
+    }
+]
